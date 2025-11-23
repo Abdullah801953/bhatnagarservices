@@ -1,0 +1,17 @@
+export const partners = [
+  { name: "HDFC Ergo", logo: "/part1.jpg" },
+  { name: "ICICI Lombard", logo: "/ICICI-LOMBARD-General-Insurance-1200x628.jpg" },
+  { name: "Axis Max", logo: "/OIP-(6).webp" },
+  { name: "PNB MetLife", logo: "/PNB-MetLife.jpg" },
+  { name: "Aditya Birla Capital", logo: "/e1bf220e8f3148bd55b393ae22570cbd.png" },
+  { name: "HDFC Life", logo: "/HDFC-Life-launches-Insure-India-Campaign.jpg" },
+  { name: "ICICI Prudential", logo: "/OIP-(5).webp" },
+  { name: "Royal Sundaram", logo: "/827155Royal-Sundaram-GI-logo.jpg" },
+  { name: "Reliance Insurance", logo: "/2000px-Reliance_General_Insurance.svg_.png" },
+  { name: "Bajaj Allianz", logo: "/16-15.jpg" },
+  { name: "Niva Bupa", logo: "/Niva-Bupa-Health-Insurance-Company-IPO-Details-Launch-Date-Share-Price-Size-Review.png" },
+  { name: "Star Health", logo: "/unnamed.png" },
+  { name: "Tata AIA Life", logo: "/OIP-(4).webp" },
+  { name: "Tata AIG", logo: "/TATA-AIG.jpg" },
+  { name: "Care Health", logo: "/OIP-(3).webp" },
+];
